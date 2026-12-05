@@ -7,19 +7,19 @@
     top: 0;
     left: 0;
     right: 0;
-    background: rgba(255, 255, 255, 0.8);
+    background: rgba(10, 10, 10, 0.7);
     backdrop-filter: blur(20px) saturate(180%);
     -webkit-backdrop-filter: blur(20px) saturate(180%);
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
     z-index: 1000;
     padding: 1.25rem 0;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    border-bottom: 1px solid rgba(59, 130, 246, 0.1);
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .navbar.scrolled {
-    background: rgba(255, 255, 255, 0.95);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    background: rgba(10, 10, 10, 0.95);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
     padding: 1rem 0;
 }
 
@@ -32,7 +32,10 @@
 .nav-brand {
     font-size: 1.5rem;
     font-weight: 700;
-    color: var(--primary-color);
+    background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
     letter-spacing: -0.02em;
 }
 
@@ -42,7 +45,7 @@
 }
 
 .nav-links a {
-    color: var(--text-medium);
+    color: var(--text-primary);
     text-decoration: none;
     font-weight: 500;
     font-size: 0.95rem;
@@ -52,7 +55,7 @@
 }
 
 .nav-links a.active {
-    color: var(--accent-color);
+    color: var(--accent-text);
     font-weight: 600;
 }
 
@@ -62,13 +65,14 @@
     left: 0;
     right: 0;
     bottom: -8px;
-    height: 2px;
+    height: 3px;
     border-radius: 999px;
-    background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%);
+    background: linear-gradient(90deg, #3b82f6 0%, #60a5fa 100%);
+    box-shadow: 0 4px 16px rgba(59, 130, 246, 1), 0 0 20px rgba(59, 130, 246, 0.6);
 }
 
 .nav-links a:hover {
-    color: var(--accent-color);
+    color: var(--accent-text-hover);
 }
 
 .hamburger {
@@ -81,7 +85,7 @@
 .hamburger span {
     width: 28px;
     height: 3px;
-    background: var(--text-dark);
+    background: #3b82f6;
     border-radius: 2px;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }

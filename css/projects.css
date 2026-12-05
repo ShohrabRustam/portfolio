@@ -3,8 +3,31 @@
    ============================================ */
 
 .projects {
-    background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
-    color: var(--text-dark);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    position: relative;
+    overflow: hidden;
+}
+
+.projects::before {
+    content: '';
+    position: absolute;
+    top: 20%;
+    right: 10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(37, 99, 235, 0.04) 0%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(60px);
+    animation: orb-float-2 30s ease-in-out infinite;
+}
+
+/* Dark Mode Projects Background */
+@media (prefers-color-scheme: dark) {
+    .projects::before {
+        background: radial-gradient(circle, rgba(59, 130, 246, 0.08) 0%, transparent 70%);
+        filter: blur(80px);
+    }
 }
 
 .projects .section-title {
@@ -18,8 +41,8 @@
 }
 
 .project-card {
-    background: white;
-    border: 1px solid var(--border-color);
+    background: var(--bg-primary);
+    border: 2px solid var(--border-color);
     border-radius: 20px;
     padding: 2.5rem;
     box-shadow: var(--shadow);
@@ -36,53 +59,74 @@
     position: absolute;
     top: 0;
     left: 0;
-    width: 100%;
-    height: 4px;
-    background: linear-gradient(90deg, #3b82f6 0%, #f59e0b 100%);
-    transform: scaleX(0);
-    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(29, 78, 216, 0.05) 0%, transparent 50%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
 }
 
 .project-card:hover::before {
-    transform: scaleX(1);
+    opacity: 1;
 }
 
 .project-card:hover {
     transform: translateY(-8px);
-    border-color: rgba(59, 130, 246, 0.3);
-    box-shadow: var(--shadow-xl);
+    box-shadow: 0 16px 56px rgba(29, 78, 216, 0.2);
+    border-color: var(--accent-color);
+    border-width: 2px;
+}
+
+/* Dark Mode Project Cards */
+@media (prefers-color-scheme: dark) {
+    .project-card {
+        background: rgba(15, 23, 42, 0.5);
+        border-color: rgba(59, 130, 246, 0.2);
+        backdrop-filter: blur(10px);
+    }
+    
+    .project-card::before {
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
+    }
+    
+    .project-card:hover {
+        background: rgba(15, 23, 42, 0.8);
+        border-color: rgba(59, 130, 246, 0.5);
+        box-shadow: 0 20px 50px rgba(59, 130, 246, 0.3);
+    }
 }
 
 .project-icon {
     width: 64px;
     height: 64px;
-    background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(37, 99, 235, 0.15) 100%);
+    background: rgba(59, 130, 246, 0.15);
     border-radius: 16px;
     display: flex;
     align-items: center;
     justify-content: center;
     margin-bottom: 1.25rem;
-    color: var(--accent-color);
+    color: var(--accent-text);
     font-size: 1.75rem;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .project-card:hover .project-icon {
     transform: scale(1.1) rotate(5deg);
-    background: linear-gradient(135deg, rgba(59, 130, 246, 0.2) 0%, rgba(37, 99, 235, 0.25) 100%);
+    background: rgba(59, 130, 246, 0.25);
+    color: #3b82f6;
 }
 
 .project-card h3 {
-    font-size: 1.4rem;
+    font-size: 1.5rem;
     margin-bottom: 1rem;
     font-weight: 700;
-    color: var(--text-dark);
-    letter-spacing: -0.01em;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
 }
 
 .project-card p {
     font-size: 1rem;
-    color: var(--text-light);
+    color: var(--text-secondary);
     margin-bottom: 1.5rem;
     flex-grow: 1;
     line-height: 1.7;
@@ -91,28 +135,46 @@
 .project-tech {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
+    gap: 0.625rem;
     margin: 1.5rem 0;
-    padding-bottom: 1.5rem;
-    border-bottom: 1px solid var(--border-color);
 }
 
 .project-tech span {
-    background: linear-gradient(135deg, rgba(59, 130, 246, 0.08) 0%, rgba(37, 99, 235, 0.08) 100%);
+    background: rgba(29, 78, 216, 0.1);
     color: var(--accent-color);
     padding: 0.5rem 1rem;
     border-radius: 999px;
     font-size: 0.85rem;
     font-weight: 600;
-    border: 1px solid rgba(59, 130, 246, 0.2);
+    border: 1.5px solid rgba(29, 78, 216, 0.3);
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .project-tech span:hover {
-    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
-    color: white;
-    border-color: transparent;
+    background: rgba(29, 78, 216, 0.2);
+    border-color: var(--accent-color);
     transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(29, 78, 216, 0.3);
+}
+
+/* Dark Mode Tech Tags */
+@media (prefers-color-scheme: dark) {
+    .project-card p {
+        color: #ffffff;
+        opacity: 0.95;
+    }
+    
+    .project-tech span {
+        background: rgba(59, 130, 246, 0.15);
+        color: #ffffff;
+        border-color: rgba(59, 130, 246, 0.3);
+    }
+    
+    .project-tech span:hover {
+        background: rgba(59, 130, 246, 0.25);
+        border-color: rgba(59, 130, 246, 0.6);
+        box-shadow: 0 6px 16px rgba(59, 130, 246, 0.4);
+    }
 }
 
 .project-metrics {
@@ -120,25 +182,31 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
     margin-top: auto;
+    padding-top: 1.5rem;
 }
 
 .metric {
     text-align: center;
-    padding: 0.75rem 0.5rem;
+    padding: 1rem 0.5rem;
     border-radius: 12px;
+    background: rgba(29, 78, 216, 0.08);
+    border: 2px solid rgba(29, 78, 216, 0.25);
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .metric:hover {
-    background: var(--bg-light);
+    background: rgba(29, 78, 216, 0.12);
+    border-color: rgba(29, 78, 216, 0.4);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(29, 78, 216, 0.2);
 }
 
 .metric strong {
     display: block;
-    font-size: 1.35rem;
-    color: var(--accent-color);
+    font-size: 1.5rem;
+    color: var(--accent-dark);
     margin-bottom: 0.5rem;
-    font-weight: 700;
+    font-weight: 800;
     word-wrap: break-word;
     overflow-wrap: break-word;
     line-height: 1.3;
@@ -146,9 +214,35 @@
 
 .metric span {
     display: block;
-    font-size: 0.825rem;
-    color: var(--text-light);
-    font-weight: 500;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    font-weight: 600;
     word-wrap: break-word;
     overflow-wrap: break-word;
+}
+
+/* Dark Mode Metrics */
+@media (prefers-color-scheme: dark) {
+    .metric {
+        background: rgba(59, 130, 246, 0.1);
+        border-color: rgba(59, 130, 246, 0.2);
+    }
+    
+    .metric:hover {
+        background: rgba(59, 130, 246, 0.15);
+        border-color: rgba(59, 130, 246, 0.4);
+        box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+    }
+    
+    .metric strong {
+        background: linear-gradient(135deg, #ffffff 0%, #bfdbfe 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        filter: drop-shadow(0 2px 6px rgba(59, 130, 246, 0.6));
+    }
+    
+    .metric span {
+        color: #ffffff;
+    }
 }

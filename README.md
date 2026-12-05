@@ -4,7 +4,7 @@ A modern, responsive portfolio website showcasing 4+ years of backend engineerin
 
 [![Live Demo](https://img.shields.io/badge/demo-live-success)](https://shohrabrustam.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-ShohrabRustam-blue)](https://github.com/ShohrabRustam)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shohrabrustam-0077b5)](https://www.linkedin.com/in/shohrabrustam)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shohrabrustam99-0077b5)](https://www.linkedin.com/in/shohrabrustam99)
 
 ## 👨‍💻 About
 
@@ -204,7 +204,7 @@ All content is in `index.html`. Key sections:
 **Shohrab Rustam** - Backend Software Engineer
 
 - 📧 Email: [mohdrustam001@gmail.com](mailto:mohdrustam001@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/shohrabrustam](https://www.linkedin.com/in/shohrabrustam)
+- 💼 LinkedIn: [linkedin.com/in/shohrabrustam99](https://www.linkedin.com/in/shohrabrustam99)
 - 🐙 GitHub: [github.com/ShohrabRustam](https://github.com/ShohrabRustam)
 - 📱 Phone: +91 7417 200 362
 - 📍 Location: Bangalore, India

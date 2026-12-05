@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Shohrab Rustam - Backend Software Engineer with 4+ years of experience in Java, Spring Boot, and Microservices. Specialized in building scalable fintech systems serving 20M+ users.">
+    <meta name="description" content="Shohrab Rustam - Backend Software Engineer with 5+ years of experience in Java, Spring Boot, and Microservices. Specialized in building scalable fintech systems serving 20M+ users.">
     <meta name="keywords" content="Shohrab Rustam, Java Developer, Spring Boot Expert, Microservices Architect, Backend Engineer, Software Engineer, Fintech Developer, Bangalore">
     <meta name="author" content="Shohrab Rustam">
     <link rel="canonical" href="https://shohrabrustam.github.io/portfolio/">
     
     <!-- Open Graph Meta Tags for Social Sharing -->
     <meta property="og:title" content="Shohrab Rustam | Backend Software Engineer">
-    <meta property="og:description" content="4+ years of experience building scalable microservices and fintech systems. Java • Spring Boot • Kafka • 20M+ users served.">
+    <meta property="og:description" content="5+ years of experience building scalable microservices and fintech systems. Java • Spring Boot • Kafka • 20M+ users served.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://shohrabrustam.github.io/portfolio/">
     <meta property="og:image" content="https://shohrabrustam.github.io/portfolio/assets/profile-og.jpg">
@@ -20,7 +20,7 @@
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Shohrab Rustam | Backend Software Engineer">
-    <meta name="twitter:description" content="4+ years building scalable fintech systems. Java • Spring Boot • Microservices • 20M+ users.">
+    <meta name="twitter:description" content="5+ years building scalable fintech systems. Java • Spring Boot • Microservices • 20M+ users.">
     <meta name="twitter:image" content="https://shohrabrustam.github.io/portfolio/assets/profile-og.jpg">
     
     <!-- Theme Color -->
@@ -53,13 +53,30 @@
     <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/portfolio-refresh.css?v=20261205-14">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <canvas id="particleField" class="particle-field" aria-hidden="true"></canvas>
+    <div class="intro-overlay" id="introOverlay" aria-hidden="true">
+        <div class="intro-glow"></div>
+        <div class="intro-name">Shohrab Rustam</div>
+    </div>
+
     <!-- Navigation -->
     <nav class="navbar">
         <div class="container">
-            <div class="nav-brand">Shohrab Rustam</div>
+            <div class="nav-brand-group">
+                <div class="nav-brand">Shohrab Rustam</div>
+                <div class="nav-social-links" role="group" aria-label="Social profiles">
+                    <a href="https://www.linkedin.com/in/shohrabrustam99" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn">
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://github.com/ShohrabRustam" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+                        <i class="fab fa-github" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
             <div class="nav-links">
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
@@ -68,6 +85,9 @@
                 <a href="#skills">Skills</a>
                 <a href="#contact">Contact</a>
             </div>
+            <button class="theme-toggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+                <i class="fas fa-sun"></i>
+            </button>
             <div class="hamburger" onclick="toggleMenu()">
                 <span></span>
                 <span></span>
@@ -78,20 +98,33 @@
 
     <!-- Hero Section -->
     <section id="home" class="hero">
+        <div class="hero-orb orb-a" aria-hidden="true"></div>
+        <div class="hero-orb orb-b" aria-hidden="true"></div>
+        <div class="hero-network" aria-hidden="true">
+            <span class="network-line line-one"></span>
+            <span class="network-line line-two"></span>
+            <span class="network-line line-three"></span>
+            <span class="network-node node-one"></span>
+            <span class="network-node node-two"></span>
+            <span class="network-node node-three"></span>
+            <span class="network-node node-four"></span>
+            <span class="network-node node-five"></span>
+        </div>
         <div class="container">
             <div class="hero-content">
-                <h1 class="hero-title">Hi, I'm <span class="highlight">Shohrab Rustam</span></h1>
+                <h1 class="hero-title"><span class="hero-kicker">Hi, I'm</span><span class="highlight">Shohrab Rustam</span></h1>
                 <h2 class="hero-subtitle">Backend Software Engineer</h2>
                 <div class="hero-badge">
                     <i class="fas fa-code"></i> Java • Spring Boot • Microservices • Fintech Systems
                 </div>
                 <p class="hero-description">
-                    4+ years of experience architecting high-performance microservices and distributed systems 
+                    5+ years of experience architecting high-performance microservices and distributed systems 
                     for fintech platforms serving 20M+ users. I specialize in modernizing legacy systems, optimizing backend performance, and building reliable event-driven platforms with Java, Spring Boot, and Apache Kafka.
                 </p>
+                <div class="hero-rule" aria-hidden="true"></div>
                 <div class="hero-stats">
                     <div class="stat">
-                        <h3>4+</h3>
+                        <h3>5+</h3>
                         <p>Years Experience</p>
                     </div>
                     <div class="stat">
@@ -116,7 +149,7 @@
                     </a>
                 </div>
                 <div class="social-links" style="display: flex; gap: 1rem; justify-content: center; margin-top: 2rem;">
-                    <a href="https://www.linkedin.com/in/shohrabrustam" target="_blank" rel="noopener noreferrer" 
+                    <a href="https://www.linkedin.com/in/shohrabrustam99" target="_blank" rel="noopener noreferrer" 
                        style="display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; 
                               background: white; border-radius: 50%; color: #0077b5; font-size: 1.5rem; 
                               transition: all 0.3s ease; border: 2px solid #e5e7eb; text-decoration: none;"
@@ -164,7 +197,7 @@
             <div class="about-content">
                 <div class="about-text">
                     <p>
-                        I'm a Backend Software Engineer with 4+ years of experience building scalable backend systems in the fintech domain. 
+                        I'm a Backend Software Engineer with 5+ years of experience building scalable backend systems in the fintech domain. 
                         Currently working at mPokket Financial Services, I specialize in microservices architecture, event-driven systems, 
                         and distributed computing.
                     </p>
@@ -264,6 +297,7 @@
     <!-- Projects Section -->
     <section id="projects" class="projects">
         <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
             <div class="projects-grid">
                 <div class="project-card">
                     <div class="project-icon">
@@ -591,11 +625,11 @@
                                 <span>mohdrustam001@gmail.com</span>
                             </div>
                         </a>
-                        <a href="https://www.linkedin.com/in/shohrabrustam" target="_blank" rel="noopener noreferrer" class="contact-method">
+                        <a href="https://www.linkedin.com/in/shohrabrustam99" target="_blank" rel="noopener noreferrer" class="contact-method">
                             <i class="fab fa-linkedin-in"></i>
                             <div>
                                 <strong>LinkedIn</strong>
-                                <span>linkedin.com/in/shohrabrustam</span>
+                                <span>linkedin.com/in/shohrabrustam99</span>
                             </div>
                         </a>
                         <a href="https://github.com/ShohrabRustam" target="_blank" rel="noopener noreferrer" class="contact-method">
@@ -650,34 +684,34 @@
         <div class="container">
             <div style="display: flex; flex-direction: column; align-items: center; gap: 1.5rem;">
                 <div class="footer-social" style="display: flex; gap: 1.25rem; align-items: center;">
-                    <a href="https://www.linkedin.com/in/shohrabrustam" target="_blank" rel="noopener noreferrer" 
-                       style="color: #94a3b8; font-size: 1.5rem; transition: all 0.3s ease; text-decoration: none;"
+                    <a href="https://www.linkedin.com/in/shohrabrustam99" target="_blank" rel="noopener noreferrer"
+                       style="color: #475569; font-size: 1.5rem; transition: all 0.3s ease; text-decoration: none;"
                        onmouseover="this.style.color='#0077b5'; this.style.transform='translateY(-3px)';"
-                       onmouseout="this.style.color='#94a3b8'; this.style.transform='translateY(0)';"
+                       onmouseout="this.style.color='#475569'; this.style.transform='translateY(0)';"
                        title="Connect on LinkedIn"
                        aria-label="LinkedIn Profile">
                         <i class="fab fa-linkedin-in"></i>
                     </a>
                     <a href="https://github.com/ShohrabRustam" target="_blank" rel="noopener noreferrer"
-                       style="color: #94a3b8; font-size: 1.5rem; transition: all 0.3s ease; text-decoration: none;"
-                       onmouseover="this.style.color='#333'; this.style.transform='translateY(-3px)';"
-                       onmouseout="this.style.color='#94a3b8'; this.style.transform='translateY(0)';"
+                       style="color: #475569; font-size: 1.5rem; transition: all 0.3s ease; text-decoration: none;"
+                       onmouseover="this.style.color='#1f2937'; this.style.transform='translateY(-3px)';"
+                       onmouseout="this.style.color='#475569'; this.style.transform='translateY(0)';"
                        title="View GitHub Profile"
                        aria-label="GitHub Profile">
                         <i class="fab fa-github"></i>
                     </a>
                     <a href="mailto:mohdrustam001@gmail.com"
-                       style="color: #94a3b8; font-size: 1.5rem; transition: all 0.3s ease; text-decoration: none;"
-                       onmouseover="this.style.color='#ea4335'; this.style.transform='translateY(-3px)';"
-                       onmouseout="this.style.color='#94a3b8'; this.style.transform='translateY(0)';"
+                       style="color: #475569; font-size: 1.5rem; transition: all 0.3s ease; text-decoration: none;"
+                       onmouseover="this.style.color='#dc2626'; this.style.transform='translateY(-3px)';"
+                       onmouseout="this.style.color='#475569'; this.style.transform='translateY(0)';"
                        title="Send Email"
                        aria-label="Email">
                         <i class="fas fa-envelope"></i>
                     </a>
                     <a href="tel:+917417200362"
-                       style="color: #94a3b8; font-size: 1.5rem; transition: all 0.3s ease; text-decoration: none;"
-                       onmouseover="this.style.color='#10b981'; this.style.transform='translateY(-3px)';"
-                       onmouseout="this.style.color='#94a3b8'; this.style.transform='translateY(0)';"
+                       style="color: #475569; font-size: 1.5rem; transition: all 0.3s ease; text-decoration: none;"
+                       onmouseover="this.style.color='#059669'; this.style.transform='translateY(-3px)';"
+                       onmouseout="this.style.color='#475569'; this.style.transform='translateY(0)';"
                        title="Call Me"
                        aria-label="Phone">
                         <i class="fas fa-phone"></i>
@@ -692,6 +726,14 @@
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
+    <a class="hire-me-button" href="#contact" aria-label="Hire me">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+        <span>Hire Me</span>
+    </a>
+
+    <script src="js/script.js?v=20261204-3"></script>
 </body>
 </html>
